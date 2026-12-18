@@ -1,0 +1,17 @@
+TIP,COD_COTA,TITLU,AN_APARITIE,AUTOR_SAU_NR,GEN_SAU_PERIODICITATE
+CARTE,ISBN-978-0134685991,Effective Java,2018,Joshua Bloch,Programare
+CARTE,ISBN-978-0132350884,Clean Code,2008,Robert C. Martin,Inginerie Software
+REVISTA,ISSN-1234-5678,Communications of the ACM,2026,11,Lunar
+CARTE,ISBN-978-9734640560,Morometii,1955,Marin Preda,Beletristica
+REVISTA,ISSN-8765-4321,IEEE Software,2026,5,Bimestrial
+CARTE,ISBN-978-0201633610,Design Patterns,1994,Erich Gamma,Inginerie Software
+CARTE,ISBN-978-0596009205,Head First Java,2005,Kathy Sierra,Programare
+CARTE,ISBN-978-0321356680,Java Concurrency in Practice,2006,Brian Goetz,Programare
+CARTE,ISBN-978-9734650668,Enigma Otiliei,1938,George Calinescu,Beletristica
+CARTE,ISBN-978-9734672103,Ion,1920,Liviu Rebreanu,Beletristica
+CARTE,ISBN-978-0262033848,Introduction to Algorithms,2009,Thomas H. Cormen,Algoritmi
+REVISTA,ISSN-0018-9162,IEEE Computer,2026,10,Lunar
+REVISTA,ISSN-1557-7317,ACM Queue,2026,3,Bimestrial
+CARTE,ISBN-978-0000000001,Linie cu coloane lipsa,2020,Autor Necunoscut
+CARTE,ISBN-978-0000000002,Carte cu an invalid,doua mii,Autor Test,Programare
+REVISTA,ISSN-0000-0003,Revista cu editie invalida,2025,unsprezece,Lunar
